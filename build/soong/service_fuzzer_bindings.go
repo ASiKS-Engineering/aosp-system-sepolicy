@@ -268,6 +268,9 @@ var (
 		"broadcastradio":                                                       EXCEPTION_NO_FUZZER,
 		"bugreport":                                                            EXCEPTION_NO_FUZZER,
 		"cacheinfo":                                                            EXCEPTION_NO_FUZZER,
+		// Camper Navigator uses a Java Binder stub; automatic Java service fuzzers
+		// are not supported (b/287102710).
+		"camper_navigator":                                                     EXCEPTION_NO_FUZZER,
 		"carrier_config":                                                       EXCEPTION_NO_FUZZER,
 		"clipboard":                                                            EXCEPTION_NO_FUZZER,
 		"cloudsearch":                                                          EXCEPTION_NO_FUZZER,
